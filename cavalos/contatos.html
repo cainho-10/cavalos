@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - Centro Equestre Cavalgada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fafafa;
+            color: #333;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #ffcc70;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .contato-info {
+            margin: 20px 0;
+        }
+
+        .formulario-contato {
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ccc;
+            max-width: 500px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Centro Equestre Cavalgada</h1>
+        <p>Seu novo companheiro de sela espera por você!</p>
+    </header>
+
+    <section class="contato-info">
+        <h2>Informações de Contato</h2>
+        <p><strong>Endereço:</strong> Estrada dos Cavalos, 123 - Bairro Rural - São Paulo, SP</p>
+        <p><strong>Telefone:</strong> (11) 98765-4321</p>
+        <p><strong>Email:</strong> contato@cavalgada.com.br</p>
+        <p><strong>Horário de Atendimento:</strong> Seg a Sáb - 8h às 17h</p>
+    </section>
+
+    <section class="formulario-contato">
+        <h2>Envie uma Mensagem</h2>
+        <form action="#" method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+</body>
+</html>

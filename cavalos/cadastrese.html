@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7fafc;
+            margin: 0;
+            padding: 0;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-top: 40px;
+        }
+        form {
+            background: #fff;
+            max-width: 400px;
+            margin: 40px auto;
+            padding: 30px 40px 25px 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #444;
+            font-weight: 500;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        select {
+            width: 100%;
+            padding: 10px 8px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+            transition: border 0.2s;
+            box-sizing: border-box;
+        }
+        input:focus, select:focus {
+            border-color: #4a90e2;
+            outline: none;
+        }
+        button[type="submit"] {
+            width: 100%;
+            background: #4a90e2;
+            color: #fff;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button[type="submit"]:hover {
+            background: #357abd;
+        }
+    </style>
+</head>
+<body>
+    <h2>Cadastro - Site de Venda de Cavalos</h2>
+    <form action="" method="post" autocomplete="on">
+        <label for="name">Nome Completo:</label>
+        <input type="text" id="name" name="name" required autocomplete="name">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+
+        <label for="password">Senha:</label>
+        <input type="password" id="password" name="password" required autocomplete="new-password">
+
+        <label for="confirm_password">Confirme a Senha:</label>
+        <input type="password" id="confirm_password" name="confirm_password" required autocomplete="new-password">
+
+        <label for="phone">Telefone:</label>
+        <input type="tel" id="phone" name="phone" required autocomplete="tel">
+
+        <label for="address">Endereço:</label>
+        <input type="text" id="address" name="address" required autocomplete="street-address">
+
+        <label for="city">Cidade:</label>
+        <input type="text" id="city" name="city" required autocomplete="address-level2">
+
+        <label for="state">Estado:</label>
+        <select id="state" name="state" required autocomplete="address-level1">
+            <option value="">Selecione o estado</option>
+            <option value="AC">Acre</option>
+            <option value="AL">Alagoas</option>
+            <option value="AP">Amapá</option>
+            <option value="AM">Amazonas</option>
+            <option value="BA">Bahia</option>
+            <option value="CE">Ceará</option>
+            <option value="DF">Distrito Federal</option>
+            <option value="ES">Espírito Santo</option>
+            <option value="GO">Goiás</option>
+            <option value="MA">Maranhão</option>
+            <option value="MT">Mato Grosso</option>
+            <option value="MS">Mato Grosso do Sul</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="PA">Pará</option>
+            <option value="PB">Paraíba</option>
+            <option value="PR">Paraná</option>
+            <option value="PE">Pernambuco</option>
+            <option value="PI">Piauí</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="RN">Rio Grande do Norte</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="RO">Rondônia</option>
+            <option value="RR">Roraima</option>
+            <option value="SC">Santa Catarina</option>
+            <option value="SP">São Paulo</option>
+            <option value="SE">Sergipe</option>
+            <option value="TO">Tocantins</option>
+        </select>
+
+        <label for="zip">CEP:</label>
+        <input type="text" id="zip" name="zip" required autocomplete="postal-code">
+
+        <button type="submit">Cadastrar</button>
+        <button type="button" onclick="window.location.href='Páginainicial.html'" style="width: 100%; background: #4a90e2; color: #fff; border: none; padding: 12px; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.2s; margin-top: 10px;">Voltar</button>
+
+    </form>
+</body>
+</html>

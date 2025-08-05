@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haras Companheiro</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffb347;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #ffa500;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            background: url('https://images.unsplash.com/photo-1601758123927-196d5f19a5ca') no-repeat center center/cover;
+            color: white;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 2px 2px 6px #000;
+        }
+
+        .banner h2 {
+            font-size: 3em;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 20px;
+            font-size: 2em;
+            color: #ff8c00;
+        }
+
+        .sobre p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .produtos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .card p {
+            margin: 0 0 15px;
+            color: #666;
+        }
+
+        .depoimentos blockquote {
+            font-style: italic;
+            max-width: 600px;
+            margin: 0 auto 20px;
+            color: #555;
+        }
+
+        footer {
+            background-color: #ffb347;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Haras Companheiro</h1>
+        <p>Amor em cada relincho</p>
+    </header>
+
+    <nav>
+        <a href="login.html">Login</a>
+        <a href="contatos.html">Contatos</a>
+        <a href="carrinho.html">Carrinho</a>
+    </nav>
+
+    <div class="banner">
+        <h2>Encontre seu novo companheiro equino!</h2>
+    </div>
+
+<div style="text-align: center;">
+  <video src="c:\Users\Caio\Downloads\videoplayback.mp4" controls width="600"></video>
+</div>
+    <section class="section sobre" id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>
+            Somos apaixonados por cavalos! No Haras Companheiro, oferecemos cavalos de diversas raças com todo cuidado, vacinação e acompanhamento veterinário.
+            Aqui, você encontra não apenas um cavalo, mas um companheiro fiel para a vida toda.
+        </p>
+    </section>
+
+    <section class="section" id="cavalos">
+        <h2>Cavalos Disponíveis</h2>
+        <div class="produtos">
+            <div class="card">
+                <img src="img/cavalo arabe.webp" alt="Cavalo Árabe">
+                <h3>Árabe</h3>
+                <p>14 anos - Macho</p>
+            </div>
+            <div class="card">
+                <img src="img/frisio.jpg" alt="Cavalo Frísio">
+                <h3>Frísio</h3>
+                <p>11 anos - Macho</p>
+            </div>
+            <div class="card">
+                <img src="img/Mangalarga_Marchador.jpg" alt="Mangalarga Marchador">
+                <h3>Mangalarga Marchador</h3>
+                <p>10 anos - Macho</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section depoimentos" id="depoimentos">
+        <h2>Depoimentos</h2>
+        <blockquote>
+            "Adotei meu Mangalarga Marchador com o Haras Companheiro e foi a melhor decisão da minha vida. Atendimento excelente!"
+        </blockquote>
+        <blockquote>
+            "Os cavalos são muito bem cuidados. Comprei meu Frísio aqui e ele chegou vacinado e saudável."
+        </blockquote>
+    </section>
+
+    <footer id="contato">
+        <p><strong>Endereço:</strong> Rua dos Cavalos, 123 - Petville, São Paulo - SP</p>
+        <p><strong>Telefone:</strong> (11) 98765-4321 | <strong>Email:</strong> contato@companheiro.com.br</p>
+        <p>
+            Siga-nos:
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a>
+        </p>
+        <p>&copy; 2025 Haras Companheiro. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
